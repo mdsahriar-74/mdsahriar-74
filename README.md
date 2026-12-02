@@ -34,4 +34,4 @@ I am an Alim (HSC 2027) student at **Tamirul Millat Kamil Madrasah, Tongi, Gazip
 
 ### 📫 Connect With Me
 * **Location:** Tongi, Gazipur, Bangladesh
-* **GitHub:** mdsahriar-74(https://github.com)
+* **GitHub:** https://github.com/mdsahriar-74/
